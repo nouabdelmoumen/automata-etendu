@@ -2,7 +2,7 @@
 
 Extension pédagogique en Python de [`automata-lib`](https://github.com/caleb531/automata),
 développée dans le cadre de la licence Mathématiques-Informatique à
-l'Université Grenoble Alpes (site de Valence), 2026–2027.
+l'Université Grenoble Alpes, 2026–2027.
 
 Le projet rend accessibles, sous forme de méthodes Python, des constructions et
 algorithmes classiques étudiés en théorie des langages et des automates.
@@ -213,9 +213,11 @@ par des lettres sont principalement prévues pour AFD/AFN. La syntaxe du parser
 pédagogique diffère de celle du parser natif (notamment les opérateurs avancés).
 Les algorithmes lisibles ne sont pas tous optimaux en temps ou en mémoire.
 
-## Auteur et licence
+## Auteur et encadrement pédagogique
 
-Projet pédagogique : Najib Ouabdelmoumen, Université Grenoble Alpes.
+**Auteur :** Najib OUABDELMOUMEN
+**Encadrant :** François KANY
+ **Établissement :** Université Grenoble Alpes
 
 Ce projet dépend de [automata-lib](https://github.com/caleb531/automata),
 créé par **Caleb Evans** (Copyright 2016–2026), distribué sous licence MIT
