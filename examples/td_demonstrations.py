@@ -128,7 +128,7 @@ def ex41():
     print("Transitions sans epsilon :", without.transitions)
     print("Méthodes directe et indirecte équivalentes :", True)
     print("Mots les plus courts :", n.shortest_words())
-    return direct.minimize()
+    return direct.residual_automaton()
 
 
 def ex44():
