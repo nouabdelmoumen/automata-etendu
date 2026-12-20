@@ -215,9 +215,9 @@ Les algorithmes lisibles ne sont pas tous optimaux en temps ou en mémoire.
 
 ## Auteur et encadrement pédagogique
 
-**Auteur :** Najib OUABDELMOUMEN
-**Encadrant :** François KANY
- **Établissement :** Université Grenoble Alpes
+- **Auteur :** Najib OUABDELMOUMEN
+- **Encadrant :** François KANY
+- **Établissement :** Université Grenoble Alpes
 
 Ce projet dépend de [automata-lib](https://github.com/caleb531/automata),
 créé par **Caleb Evans** (Copyright 2016–2026), distribué sous licence MIT
