@@ -1,0 +1,4 @@
+automata-lib==9.2.0
+cached-method==0.1.0
+graphviz==0.21
+pytest==9.2.0
